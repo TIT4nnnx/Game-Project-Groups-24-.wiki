@@ -1,1 +1,1 @@
-concept
+Welcome to the Gameproject Groups 24 wiki!
